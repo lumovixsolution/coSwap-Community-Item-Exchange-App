@@ -1,0 +1,52 @@
+import { Outlet } from 'react-router-dom'
+import { AnimatePresence, motion } from 'framer-motion'
+import { useLocation } from 'react-router-dom'
+import Navbar from '../components/Navbar'
+import Sidebar from '../components/Sidebar'
+import Footer from '../components/Footer'
+import PageTransition from '../components/PageTransition'
+
+export default function MainLayout() {
+  const location = useLocation()
+
+  return (
+    <div className="page-shell bg-mesh flex min-h-screen flex-col">
+      <Navbar />
+      <div className="mx-auto flex w-full max-w-7xl flex-1">
+        <Sidebar />
+        <main className="min-w-0 flex-1 px-4 py-6 sm:px-6 lg:py-8">
+          <AnimatePresence mode="wait">
+            <PageTransition key={location.pathname}>
+              <Outlet />
+            </PageTransition>
+          </AnimatePresence>
+        </main>
+      </div>
+      <Footer />
+    </div>
+  )
+}
+
+export function AuthLayout() {
+  const location = useLocation()
+
+  return (
+    <div className="page-shell bg-mesh relative flex min-h-screen items-center justify-center overflow-hidden px-4 py-10">
+      <motion.div
+        className="pointer-events-none absolute -left-20 top-10 h-72 w-72 rounded-full bg-eco-purple/30 blur-3xl"
+        animate={{ x: [0, 40, 0], y: [0, 30, 0] }}
+        transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
+      />
+      <motion.div
+        className="pointer-events-none absolute -right-16 bottom-10 h-80 w-80 rounded-full bg-eco-emerald/20 blur-3xl"
+        animate={{ x: [0, -30, 0], y: [0, -40, 0] }}
+        transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
+      />
+      <AnimatePresence mode="wait">
+        <PageTransition key={location.pathname}>
+          <Outlet />
+        </PageTransition>
+      </AnimatePresence>
+    </div>
+  )
+}

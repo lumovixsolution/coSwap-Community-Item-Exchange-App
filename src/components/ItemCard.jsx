@@ -2,6 +2,7 @@ import { Heart, MapPin } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import Badge from './Badge'
+import SafeImage from './SafeImage'
 import { useApp } from '../context/AppContext'
 import { conditionColors, formatDistance, cn } from '../utils/helpers'
 import { getUserById } from '../data'
@@ -19,13 +20,12 @@ export default function ItemCard({ item, className = '' }) {
       whileHover={{ y: -4 }}
       className={cn('group glass overflow-hidden rounded-2xl', className)}
     >
-      <div className="relative aspect-[4/3] overflow-hidden">
-        <Link to={`/items/${item.id}`}>
-          <img
+      <div className="relative aspect-[4/3] overflow-hidden bg-eco-card">
+        <Link to={`/items/${item.id}`} className="block h-full w-full">
+          <SafeImage
             src={item.images[0]}
             alt={item.name}
             className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-            loading="lazy"
           />
         </Link>
         <button
@@ -52,7 +52,7 @@ export default function ItemCard({ item, className = '' }) {
         </Link>
         <div className="flex items-center justify-between gap-2 text-sm text-eco-muted">
           <div className="flex min-w-0 items-center gap-2">
-            <img src={owner?.avatar} alt="" className="h-6 w-6 rounded-full object-cover" />
+            <SafeImage src={owner?.avatar} alt="" className="h-6 w-6 rounded-full object-cover" />
             <span className="truncate">{owner?.name}</span>
           </div>
           <span className="inline-flex shrink-0 items-center gap-1 text-eco-emerald">

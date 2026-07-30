@@ -45,7 +45,7 @@ export const items = [
     description: 'Solid walnut side table with tapered legs. Minor scuffs on top. Ideal for living rooms.',
     images: [
       'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&q=80',
-      'https://images.unsplash.com/photo-1532372320572-cda256256de2?w=800&q=80',
+      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80',
     ],
     ownerId: 'u9',
     distance: 3.1,
@@ -83,7 +83,7 @@ export const items = [
     description: 'Extra-thick non-slip yoga mat with two cork blocks and carrying strap. Cleaned and sanitized.',
     images: [
       'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&q=80',
-      'https://images.unsplash.com/photo-1599901860904-17e6edd1c5c7?w=800&q=80',
+      'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80',
     ],
     ownerId: 'u5',
     distance: 1.5,
@@ -121,7 +121,7 @@ export const items = [
     description: 'Ultrasonic ceramic diffuser with 5 essential oil bottles. Soft LED night light modes.',
     images: [
       'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800&q=80',
-      'https://images.unsplash.com/photo-1602923696082-148c08f78a68?w=800&q=80',
+      'https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=800&q=80',
     ],
     ownerId: 'u3',
     distance: 2.0,
@@ -159,7 +159,7 @@ export const items = [
     description: 'Beginner-friendly acoustic guitar with soft case and tuner. Great tone, light fret wear.',
     images: [
       'https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&q=80',
-      'https://images.unsplash.com/photo-1525201542705-2abec5b3b3d4?w=800&q=80',
+      'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80',
     ],
     ownerId: 'u8',
     distance: 5.6,
@@ -177,7 +177,7 @@ export const items = [
     condition: 'Like New',
     description: '6-quart enameled Dutch oven in forest green. Barely used, no chips or stains.',
     images: [
-      'https://images.unsplash.com/photo-1584990347449-a2d4c0f0b0c3?w=800&q=80',
+      'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80',
       'https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80',
     ],
     ownerId: 'u9',
@@ -329,7 +329,7 @@ export const items = [
     condition: 'Good',
     description: '48ft warm LED string lights, weatherproof. Great for patios and balconies.',
     images: [
-      'https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=800&q=80',
+      'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800&q=80',
       'https://images.unsplash.com/photo-1465146633011-14f8e0781093?w=800&q=80',
     ],
     ownerId: 'u10',
@@ -406,7 +406,7 @@ export const items = [
     description: 'Charcoal wool blend coat, size L. Warm and stylish with deep pockets.',
     images: [
       'https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800&q=80',
-      'https://images.unsplash.com/photo-1544923246-77307dd25435?w=800&q=80',
+      'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80',
     ],
     ownerId: 'u1',
     distance: 0.4,
@@ -481,7 +481,7 @@ export const items = [
     condition: 'Good',
     description: 'Catan, Ticket to Ride, and Azul. All complete with manuals.',
     images: [
-      'https://images.unsplash.com/photo-1610890716171-6b1bb98ffac3?w=800&q=80',
+      'https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800&q=80',
       'https://images.unsplash.com/photo-1632501641765-e568d28b0015?w=800&q=80',
     ],
     ownerId: 'u7',
@@ -501,7 +501,7 @@ export const items = [
     description: 'Ionic hair dryer with concentrator and diffuser attachments. Quiet motor.',
     images: [
       'https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=800&q=80',
-      'https://images.unsplash.com/photo-1631730486572-226b1e126018?w=800&q=80',
+      'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800&q=80',
     ],
     ownerId: 'u3',
     distance: 2.6,
@@ -519,7 +519,7 @@ export const items = [
     condition: 'Like New',
     description: 'Self-watering planter with basil, mint, and cilantro pods. LED grow light included.',
     images: [
-      'https://images.unsplash.com/photo-1466692476866-aef1dfb1e735?w=800&q=80',
+      'https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80',
       'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80',
     ],
     ownerId: 'u5',
@@ -557,7 +557,7 @@ export const items = [
     condition: 'Like New',
     description: '16-piece matte stoneware set for 4. Soft sage green. No chips or cracks.',
     images: [
-      'https://images.unsplash.com/photo-1603199506016-b9a694b5162d?w=800&q=80',
+      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&q=80',
       'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80',
     ],
     ownerId: 'u9',

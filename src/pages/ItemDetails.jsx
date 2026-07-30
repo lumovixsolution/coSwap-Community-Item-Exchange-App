@@ -12,6 +12,7 @@ import {
   RefreshCw,
 } from 'lucide-react'
 import Badge from '../components/Badge'
+import SafeImage from '../components/SafeImage'
 import { enrichItem, getItemById } from '../data'
 import { useApp } from '../context/AppContext'
 import { conditionColors, formatDistance, cn } from '../utils/helpers'
@@ -41,33 +42,37 @@ export default function ItemDetails() {
 
       <div className="grid gap-8 lg:grid-cols-2">
         <div className="space-y-3">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-eco-card">
             <AnimatePresence mode="wait">
-              <motion.img
+              <motion.div
                 key={imgIndex}
-                src={item.images[imgIndex]}
-                alt={item.name}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                className="h-full w-full object-cover"
-              />
+                className="absolute inset-0"
+              >
+                <SafeImage
+                  src={item.images[imgIndex]}
+                  alt={item.name}
+                  className="h-full w-full object-cover"
+                />
+              </motion.div>
             </AnimatePresence>
             <button
               type="button"
               onClick={prev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-black/50 p-2 text-white backdrop-blur"
+              className="absolute left-3 top-1/2 z-10 -translate-y-1/2 rounded-full bg-black/50 p-2 text-white backdrop-blur"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
             <button
               type="button"
               onClick={next}
-              className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-black/50 p-2 text-white backdrop-blur"
+              className="absolute right-3 top-1/2 z-10 -translate-y-1/2 rounded-full bg-black/50 p-2 text-white backdrop-blur"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
-            <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1.5">
+            <div className="absolute bottom-3 left-1/2 z-10 flex -translate-x-1/2 gap-1.5">
               {item.images.map((_, i) => (
                 <button
                   key={i}
@@ -92,7 +97,7 @@ export default function ItemDetails() {
                   i === imgIndex ? 'border-eco-purple' : 'border-white/10 opacity-70'
                 )}
               >
-                <img src={img} alt="" className="h-full w-full object-cover" />
+                <SafeImage src={img} alt="" className="h-full w-full object-cover" />
               </button>
             ))}
           </div>
